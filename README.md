@@ -67,9 +67,6 @@ Actively building projects as part of the CodePro program and exploring personal
 
 <div align="center">
 
-![Miqueas's GitHub Stats](https://github-readme-stats.vercel.app/api?username=cannedcoke&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cannedcoke&layout=compact&theme=tokyonight&hide_border=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=cannedcoke&theme=tokyonight&hide_border=true)
 
