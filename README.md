@@ -63,17 +63,6 @@ Actively building projects as part of the CodePro program and exploring personal
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-
-![GitHub Streak](https://streak-stats.demolab.com?user=cannedcoke&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 ## Contact
 
 [![Email](https://img.shields.io/badge/miqueas736d%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:miqueas736d@gmail.com)
