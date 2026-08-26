@@ -1,9 +1,9 @@
 <div align="center">
 
 # Miqueas Zarate
-**Junior Developer · Computer Engineering Student**
+**Developer · Computer Engineering Student**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Backend+%26+Full+Stack+Developer;Mobile+Developer;5th+Year+Computer+Engineering+Student;Always+learning%2C+always+building)](https://github.com/cannedcoke)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Backend+%26+Full+Stack+Developer;5th+Year+Computer+Engineering+Student;Cloud+Practitioner)](https://github.com/cannedcoke)
 
 </div>
 
@@ -53,21 +53,12 @@ I hold a **C1 English certification** from the British Council.
 
 **Tools**
 
+![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified%20Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-## Current Projects
-
-Actively building projects as part of the CodePro program. See pinned repositories for the latest work.
-
-## What I'm Learning
-
-- Mobile development with Flutter & Dart
-- System design and software architecture
-- Unit and integration testing
-- Building and deploying production-ready applications
 
 ## Contact
 
